@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .lcd-screen {
+    font-family: 'Courier New', Courier, monospace;
+    background: linear-gradient(180deg, #1b5e20 0%, #2e7d32 100%);
+    color: #d9ffd9;
+    text-shadow: 0 0 6px rgba(180, 255, 180, 0.55);
+  }
+}

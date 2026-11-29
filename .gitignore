@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+firmware/smart_bus_attendance/config.h
+
+# Local SQLite database & build outputs
+backend/data/
+frontend/dist/
+
+# Generated docs & OS artifacts
+*.log
+.DS_Store
+guide.html
+arduino_guide.html
